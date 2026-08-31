@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { @apply border-ink/10; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-cream text-ink antialiased; }
+  ::selection { @apply bg-lime text-ink; }
+}
+
+@layer components {
+  .btn-primary { @apply inline-flex items-center justify-center rounded-full bg-ink px-6 py-3 font-semibold text-white transition hover:-translate-y-0.5 hover:bg-ink/90 disabled:cursor-not-allowed disabled:opacity-60; }
+  .btn-secondary { @apply inline-flex items-center justify-center rounded-full border border-ink/20 px-5 py-2.5 font-semibold transition hover:bg-white; }
+  .card { @apply rounded-3xl border border-ink/10 bg-white shadow-card; }
+}
