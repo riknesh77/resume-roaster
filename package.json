@@ -5,7 +5,7 @@
   "description": "A simple full-stack AI resume feedback application.",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "prisma generate && next build",
     "start": "next start",
     "prisma:generate": "prisma generate",
     "prisma:push": "prisma db push"
